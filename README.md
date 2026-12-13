@@ -1,8 +1,8 @@
 # Wallet Yelp v3
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
-[![entry length](https://img.shields.io/badge/entry-199%20chars-green)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
-[![format](https://img.shields.io/badge/format-single%20line-orange)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+[![Bounty](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd.svg)](https://make.fun/competitions/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+[![Rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/israeladewumi/wallet-yelp2-makefun/rank.svg)](https://make.fun/competitions/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+[![Reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/israeladewumi/wallet-yelp2-makefun/reward.svg)](https://make.fun/competitions/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
 ## The entry
 
